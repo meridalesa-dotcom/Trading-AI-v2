@@ -1,0 +1,7 @@
+numpy<2.3
+pandas==2.2.3
+ccxt
+ta
+gymnasium
+torch
+stable-baselines3
